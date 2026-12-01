@@ -4,13 +4,13 @@ namespace Feladatok
 {
     internal class Program
     {
-        static void Main(string[] args)
+       static void Main(string[] args)
         {
             /* 1. Filmek hosszát tároló lista
               * - hozz létre egy filmek hosszát (percben) tároló listát az alábbi film hosszakkal:
               *      89, 125, 215, 102, 378, 101, 101, 86, 97, 187
               * - írd ki konzolra az összes filmhosszat a listából
-              */
+              
 
             List<int> filmHosszak = new List<int> { 89, 125, 215, 102, 378, 101, 101, 86, 97, 187 };
 
@@ -81,6 +81,7 @@ namespace Feladatok
 
             int filmdb = movies.Count;
             Console.WriteLine(filmdb);
+        */
 
         }
     }
