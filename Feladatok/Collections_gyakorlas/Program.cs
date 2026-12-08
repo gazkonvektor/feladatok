@@ -44,11 +44,45 @@
                 Írd ki minden gyümölcs súlyát a gyumolcsok listából
                 Keresd meg a legkonnyebb gyumolcsot és írd ki a nevét és súlyát
              */
+            
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine(gyumolcs.Suly);
+            }
+
+            
+            Gyumolcs legkonnyebbGyumolcs = gyumolcsok[0];
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Suly < legkonnyebbGyumolcs.Suly)
+                {
+                    legkonnyebbGyumolcs = gy;
+                }
+            }
+            Console.WriteLine($"Legkönnyebb gyümölcs: {legkonnyebbGyumolcs.Nev}, {legkonnyebbGyumolcs.Suly}");
+
+
 
             /*
                 Írd ki minden gyümölcs nevét és árát a gyumolcsok listából 
                 Keresd meg a legolcsóbb gyumolcsot és írd ki a nevét és az árát
              */
+
+            foreach (Gyumolcs gyumolcs in gyumolcsok)
+            {
+                Console.WriteLine($"{gyumolcs.Nev}: {gyumolcs.Ar} Ft");
+            }
+
+            Gyumolcs legolcsobbGyumolcs = gyumolcsok[0];
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Ar < legolcsobbGyumolcs.Ar)
+                {
+                    legolcsobbGyumolcs = gy;
+                }
+            }
+            Console.WriteLine($"Legolcsóbb gyümölcs: {legolcsobbGyumolcs.Nev}, {legolcsobbGyumolcs.Ar} Ft");
+
 
             /*
                 Írd ki minden gyümölcs nevét és árát a gyumolcsok listából
