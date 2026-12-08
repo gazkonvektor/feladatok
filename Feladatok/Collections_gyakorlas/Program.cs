@@ -104,13 +104,54 @@
              * Írd ki a gyümölcsök átlag súlyát
              */
 
+            int gyumolcsokSzama = gyumolcsok.Count;
+            double osszSuly = 0;
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                osszSuly += gy.Suly;
+            }
+            double atlagSuly = osszSuly / gyumolcsokSzama;
+            Console.WriteLine($"A gyumolcsok átlag súlya: {atlagSuly}");
+            Console.WriteLine($"A gyumolcsok átlag súlya: {Math.Round(atlagSuly, 2)}");
+
             /*
              * Írd ki a gyümölcsök átlag árát
              */
+            
+            int osszAr = 0;
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                osszAr += gy.Ar;
+            }
+            double atlagAr = (double)osszAr / gyumolcsokSzama;
+            Console.WriteLine($"A gyümölcsök átlag ára: {atlagAr}");
+            Console.WriteLine($"A gyümölcsök átlag ára: {Math.Round(atlagAr, 2)}");
 
             /*
              * Írd ki a piros gyümölcsök átlag árát
              */
+            
+            int pirosOsszAr = 0;
+            int pirosDb = 0;
+            foreach (Gyumolcs gy in gyumolcsok)
+            {
+                if (gy.Szin == "piros")
+                {
+                    pirosOsszAr += gy.Ar;
+                    pirosDb++;
+                }
+            }
+            if (pirosDb > 0)
+            {
+                double pirosAtlagAr = (double)pirosOsszAr / pirosDb;
+                Console.WriteLine($"A piros gyümölcsök átlag ára: {pirosAtlagAr}");
+                Console.WriteLine($"A piros gyümölcsök átlag ára: {Math.Round(pirosAtlagAr, 2)}");
+            }
+            else
+            {
+                Console.WriteLine("Nincs piros gyümölcs a listában.");
+            }
+
 
             /*
              * Írd ki azon gyümölcsök átlag súlyát, amik 1.0 súly alatt vannak
